@@ -1,6 +1,5 @@
 All possible words and letters for the `TA / TEXTANNOUNCEMENT` command:
 
-htheme
 A
 B
 C
