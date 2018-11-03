@@ -1,3 +1,4 @@
+All possible words and letters for the `TA / TEXTANNOUNCEMENT` command:
 A
 B
 C
