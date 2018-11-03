@@ -1,4 +1,4 @@
-**All possible words and letters for the `TA / TEXTANNOUNCEMENT` command:**
+**All possible words and letters for CASSIE:**
 A
 B
 C
