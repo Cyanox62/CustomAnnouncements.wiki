@@ -1,0 +1,15 @@
+* $scp_alive
+- $scp_start
+- $scp_dead
+- $scp_zombies
+- $classd_alive
+- $classd_escape
+- $classd_start
+- $scientists_alive
+- $scientists_escape
+- $scientists_start
+- $scp_kills
+- $grenade_kills
+- $ntf_alive
+- $ci_alive
+- $round_duration
