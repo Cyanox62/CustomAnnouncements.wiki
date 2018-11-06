@@ -1,3 +1,5 @@
+All of these variables can be put in announcements. The announcement will automatically replace them with their correct data.
+
 * $scp_alive - The number of currently alive SCPs.
 * $scp_start - The number of alive SCPs on round start.
 * $scp_dead - The amount of SCPs who have been killed.
