@@ -14,5 +14,5 @@ All of these variables can be put in announcements. The announcement will automa
 * $grenade_kills - The amount of kills by grenades in the current round.
 * $mtf_alive - The amount of currently alive Nine Tailed Fox
 * $ci_alive - The amount of currently alive Chaos Insurgency.
-* $ci_alive - The amount of currently alive Tutorials.
+* $tutorial_alive - The amount of currently alive Tutorials.
 * $round_duration - How long the round has been going on for in minutes.
