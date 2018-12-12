@@ -15,5 +15,5 @@ All of these variables can be put in announcements. The announcement will automa
 * $mtf_alive - The amount of currently alive Nine Tailed Fox
 * $ci_alive - The amount of currently alive Chaos Insurgency.
 * $tutorial_alive - The amount of currently alive Tutorials.
-* $round_duration - How long the round has been going on for in minutes.
+* $round_duration - How long the round has been going on for.
 * $escape_class - The class that escaped. **This variable will only work in the `PE / PLAYERESCAPE` command.**
