@@ -519,3 +519,11 @@
 * YOUR
 * ZETA
 * ZONE
+
+**The following are lines for SCP-079's generators.**
+* SCP079RECON1 - One generator activated
+* SCP079RECON2 - Two generators activated
+* SCP079RECON3 - Three generators activated
+* SCP079RECON4 - Four generators activated
+* SCP079RECON5 - Five generators activated + overcharge warning
+* SCP079RECON6 - Overcharge commencing
